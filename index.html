@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JEEVA - Roadside Dispatch</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #8B0000, #000033);
+            color: #ffffff;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            overflow: hidden;
+        }
+        .container {
+            max-width: 800px;
+            padding: 40px 20px;
+        }
+        .coming-soon {
+            font-size: 2.2rem;
+            color: #ffd700;
+            margin-bottom: 10px;
+            font-weight: bold;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+        }
+        h1 {
+            font-size: 3.5rem;
+            margin: 10px 0;
+            color: #ffffff;
+            text-shadow: 0 0 15px rgba(255, 0, 0, 0.6);
+        }
+        .subtitle {
+            font-size: 1.8rem;
+            color: #ffffff;
+            margin-bottom: 20px;
+        }
+        .tagline {
+            font-size: 2.2rem;
+            color: #ffd700;
+            margin: 30px 0;
+            font-weight: bold;
+        }
+        .description {
+            font-size: 1.4rem;
+            max-width: 600px;
+            margin: 0 auto 40px;
+            opacity: 0.95;
+            line-height: 1.5;
+        }
+        .tow-icon {
+            font-size: 5.5rem;
+            margin: 20px 0;
+            display: inline-block;
+            animation: flash 1.5s infinite;
+        }
+        @keyframes flash {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.6; }
+        }
+        .progress {
+            width: 70%;
+            margin: 40px auto;
+            height: 8px;
+            background: #333;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 0 10px rgba(255,255,255,0.2);
+        }
+        .progress-bar {
+            width: 70%;
+            height: 100%;
+            background: linear-gradient(to right, #ff0000, #ffffff, #0066cc);
+            animation: progress 3s infinite alternate ease-in-out;
+        }
+        @keyframes progress {
+            from { width: 50%; }
+            to { width: 85%; }
+        }
+        footer {
+            margin-top: 60px;
+            font-size: 1.1rem;
+            opacity: 0.85;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p class="coming-soon">Coming Summer 2026</p>
+        
+        <div class="tow-icon">🔧🚨</div>
+        
+        <h1>JEEVA</h1>
+        <p class="subtitle">Emergency Roadside Dispatch Platform</p>
+        
+        <div class="tagline">Faster Confirmations • Covered Vehicles & Services</div>
+        
+        <p class="description">
+            Streamlining towing dispatch for quicker response times and better coverage verification. 
+            Helping dispatchers connect drivers with reliable roadside assistance when it matters most.
+        </p>
+        
+        <div class="progress">
+            <div class="progress-bar"></div>
+        </div>
+        
+        <footer>
+            Professional Towing &amp; Roadside Assistance Solutions
+        </footer>
+    </div>
+</body>
+</html>
